@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book list &middot; Bookayo Online Library</title>
+<meta name="description" content="Bookayo Online Library: search the catalogue, borrow books and manage your loans.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="guarding">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="admin-dashboard.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <div class="page-head page-head--row">
+    <div><h1>Book list</h1><p>Add, edit or remove books. Each record is one borrowable copy.</p></div>
+    <a class="btn btn-primary" href="admin-book-form.html">+ Add a book</a>
+  </div>
+
+  <div class="summary-strip">
+    <div class="stat"><div class="stat__num" id="stat-total">0</div><div class="stat__label">Books in the catalogue</div></div>
+    <div class="stat"><div class="stat__num" id="stat-available">0</div><div class="stat__label">Available</div></div>
+    <div class="stat stat--accent"><div class="stat__num" id="stat-borrowed">0</div><div class="stat__label">Borrowed</div></div>
+    <div class="stat"><div class="stat__num" id="stat-categories">0</div><div class="stat__label">Categories</div></div>
+  </div>
+
+  <div class="table-wrap" id="table-wrap">
+    <table>
+      <caption id="caption"></caption>
+      <thead><tr><th scope="col">Book ID</th><th scope="col">Title</th><th scope="col">Author</th><th scope="col">Category</th><th scope="col">Status</th><th scope="col">Borrowed by</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+      <tbody id="book-rows"></tbody>
+    </table>
+  </div>
+  <div class="empty" id="empty" role="status" hidden>
+    <h2>There are no books yet</h2>
+    <p>Add the first book to start the catalogue.</p>
+    <div class="row row--center"><a class="btn btn-primary" href="admin-book-form.html">Add a book</a></div>
+  </div>
+</div>
+
+<template id="book-row">
+  <tr>
+    <td class="book-id"></td>
+    <td><span class="t-title"></span></td>
+    <td class="book-author"></td>
+    <td class="book-category"></td>
+    <td><span class="badge"></span></td>
+    <td class="book-borrower"></td>
+    <td class="actions">
+      <a class="btn btn-secondary btn-sm">Edit<span class="visually-hidden"></span></a>
+      <button class="btn btn-outline-danger btn-sm" type="button">Delete<span class="visually-hidden"></span></button>
+    </td>
+  </tr>
+</template>
+
+<div class="modal" id="delete-dialog" role="dialog" aria-modal="true" aria-labelledby="delete-title">
+  <div class="modal__box">
+    <h2 id="delete-title"></h2>
+    <p id="delete-text"></p>
+    <div class="modal__actions">
+      <button class="btn btn-ghost" type="button" id="delete-cancel">Cancel</button>
+      <button class="btn btn-danger" type="button" id="delete-confirm">Delete</button>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+      <p>Search the catalogue, borrow what is available and keep track of your reading.</p>
+    </div>
+    <div><h2>Explore</h2><ul data-footer="explore"></ul></div>
+    <div><h2>Account</h2><ul data-footer="account"></ul></div>
+    <div class="site-footer__bottom"><span>&copy; 2026 Bookayo Online Library</span></div>
+  </div>
+</footer>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/library.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

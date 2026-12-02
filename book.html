@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Things Fall Apart &middot; Bookayo Online Library</title>
+<meta name="description" content="Bookayo Online Library: search the catalogue, borrow books and manage your loans.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="guarding">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="main">
+<nav class="breadcrumb container" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="catalogue.html">Catalogue</a></li><li aria-current="page" id="crumb">Book</li></ol></nav>
+<div class="container">
+  <article class="details" id="details" hidden>
+    <div class="details__cover"><div class="cover cover--lg" id="cover" aria-hidden="true"><span class="cover__title"></span><span class="cover__author"></span></div></div>
+    <div>
+      <span class="tag" id="category"></span>
+      <h1 id="title"></h1>
+      <p class="details__by" id="author"></p>
+      <p class="details__desc" id="description"></p>
+      <dl class="facts">
+        <div><dt>Category</dt><dd id="fact-category"></dd></div>
+        <div><dt>Status</dt><dd><span class="badge" id="status"></span></dd></div>
+      </dl>
+      <section class="action-panel" aria-labelledby="action-title">
+        <h2 id="action-title"></h2>
+        <p id="action-text"></p>
+        <div class="row">
+          <button class="btn btn-primary btn-lg" type="button" id="action-button"></button>
+          <a class="btn btn-ghost" href="catalogue.html">Back to catalogue</a>
+        </div>
+      </section>
+    </div>
+  </article>
+  <div class="empty" id="not-found" role="status" hidden>
+    <h2>Book not found</h2>
+    <p>This book does not exist or may have been removed.</p>
+    <div class="row row--center"><a class="btn btn-primary" href="catalogue.html">Back to the catalogue</a></div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+      <p>Search the catalogue, borrow what is available and keep track of your reading.</p>
+    </div>
+    <div><h2>Explore</h2><ul data-footer="explore"></ul></div>
+    <div><h2>Account</h2><ul data-footer="account"></ul></div>
+    <div class="site-footer__bottom"><span>&copy; 2026 Bookayo Online Library</span></div>
+  </div>
+</footer>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/library.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>

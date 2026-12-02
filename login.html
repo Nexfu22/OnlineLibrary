@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in &middot; Bookayo Online Library</title>
+<meta name="description" content="Bookayo Online Library: search the catalogue, borrow books and manage your loans.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-photo">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <div class="auth auth--single">
+    <div class="form-card">
+      <h1>Welcome back</h1>
+      <p class="lead">Log in to borrow books or manage the catalogue.</p>
+      <form id="login-form" method="post">
+        <div class="field">
+          <label for="username">Username<span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="username" name="username" placeholder="Your username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password<span class="req" aria-hidden="true">*</span></label>
+          <input type="password" id="password" name="password" placeholder=" " autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Log in</button>
+      </form>
+      <p class="form-foot">New to Bookayo? <a href="signup.html">Create an account</a></p>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+      <p>Search the catalogue, borrow what is available and keep track of your reading.</p>
+    </div>
+    <div><h2>Explore</h2><ul data-footer="explore"></ul></div>
+    <div><h2>Account</h2><ul data-footer="account"></ul></div>
+    <div class="site-footer__bottom"><span>&copy; 2026 Bookayo Online Library</span></div>
+  </div>
+</footer>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

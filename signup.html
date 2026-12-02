@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign up &middot; Bookayo Online Library</title>
+<meta name="description" content="Bookayo Online Library: search the catalogue, borrow books and manage your loans.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="has-photo">
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+    <nav class="nav" aria-label="Main"></nav>
+  </div>
+</header>
+<main id="main">
+<div class="container">
+  <div class="auth">
+    <div class="auth__aside">
+      <span class="eyebrow">Free account</span>
+      <h1>Join the library</h1>
+      <p class="muted">Create an account to borrow books and keep track of your loans.</p>
+      <ul>
+        <li>Search the whole catalogue by title, author or category</li>
+        <li>Borrow any available book in one click</li>
+        <li>See what is on loan and return it when you are done</li>
+      </ul>
+    </div>
+    <div class="form-card">
+      <h2>Create your account</h2>
+      <p class="lead">Fields marked <span class="req">*</span> are required.</p>
+      <form id="signup-form" method="post">
+        <div class="field">
+          <label for="username">Username<span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="username" name="username" placeholder="e.g. sara_m" autocomplete="username" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+" title="3 to 20 characters: letters, numbers and underscores only.">
+          <p class="hint">3 to 20 characters: letters, numbers and underscores.</p>
+        </div>
+        <div class="field">
+          <label for="email">Email address<span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="password">Password<span class="req" aria-hidden="true">*</span></label>
+            <input type="password" id="password" name="password" placeholder=" " autocomplete="new-password" required minlength="8" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9]).{8,}" title="At least 8 characters with one lowercase letter, one uppercase letter and one number." aria-describedby="pw-hint">
+            <p class="hint" id="pw-hint">8+ characters with upper case, lower case and a number.</p>
+          </div>
+          <div class="field">
+            <label for="confirm-password">Confirm password<span class="req" aria-hidden="true">*</span></label>
+            <input type="password" id="confirm-password" name="confirm_password" placeholder=" " autocomplete="new-password" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="role">Account type<span class="req" aria-hidden="true">*</span></label>
+          <select id="role" name="role" required>
+            <option value="">Choose an account type</option>
+            <option value="user">User</option>
+            <option value="admin">Administrator</option>
+          </select>
+          <p class="hint">Administrator accounts are for library staff.</p>
+        </div>
+        <label class="check"><input type="checkbox" name="terms" required><span>I agree to the library lending rules<span class="req" aria-hidden="true">*</span></span></label>
+        <button class="btn btn-primary btn-block btn-lg" type="submit">Create account</button>
+      </form>
+      <p class="form-foot">Already have an account? <a href="login.html">Log in</a></p>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a class="brand" href="index.html"><span class="brand__mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 21.5V5.5"/><path d="M9 8h7"/></svg></span><span>Bookayo<small>Online Library</small></span></a>
+      <p>Search the catalogue, borrow what is available and keep track of your reading.</p>
+    </div>
+    <div><h2>Explore</h2><ul data-footer="explore"></ul></div>
+    <div><h2>Account</h2><ul data-footer="account"></ul></div>
+    <div class="site-footer__bottom"><span>&copy; 2026 Bookayo Online Library</span></div>
+  </div>
+</footer>
+<script src="js/storage.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/signup.js"></script>
+</body>
+</html>
